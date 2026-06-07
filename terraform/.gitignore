@@ -1,0 +1,20 @@
+# Terraform state — contains resource IDs and sensitive values
+# If using local state (no S3 backend), add to .gitignore
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive variable files
+*.tfvars.json
+secrets.tfvars

@@ -1,0 +1,84 @@
+# ============================================
+# Environment & Secrets (NEVER commit these)
+# ============================================
+.env
+.env.local
+.env.production
+*.pem
+*.key
+credentials.json
+
+# ============================================
+# Node.js / Frontend
+# ============================================
+node_modules/
+dist/
+.vite/
+*.local
+
+# ============================================
+# Go
+# ============================================
+backend/go-api/go.sum
+backend/go-api/server
+backend/go-api/*.exe
+vendor/
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ============================================
+# AWS
+# ============================================
+.aws/
+samconfig.toml
+.aws-sam/
+cdk.out/
+
+# ============================================
+# IDE
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================================
+# Logs & Temp
+# ============================================
+*.log
+tmp/
+temp/
+.cache/
+
+# ============================================
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/crash.log
+terraform/secrets.tfvars
+# ============================================
+*.model
+*.pkl
+*.h5
+*.pt
+*.onnx
+model_artifacts/

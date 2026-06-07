@@ -1,0 +1,281 @@
+// Mock data simulating AI analysis results from the backend.
+// In production, this comes from the Go API calling AWS services.
+// Using Amazon Product Reviews style data (public dataset format).
+
+export const reviews = [
+  {
+    id: "rev-001",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "AudioFan_Mike",
+    rating: 5,
+    title: "Best headphones I've ever owned",
+    body: "The sound quality is incredible. Crystal clear highs, deep bass, and the noise cancellation blocks out everything. I use them on my daily commute and in the office. Battery lasts a solid 7 hours. Worth every penny.",
+    date: "2024-11-15",
+    sentiment: { label: "positive", confidence: 0.96, scores: { positive: 0.96, negative: 0.01, neutral: 0.02, mixed: 0.01 } },
+    category: "sound_quality",
+    spam_score: 0.02,
+    key_phrases: ["sound quality", "noise cancellation", "battery", "daily commute"],
+  },
+  {
+    id: "rev-002",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "TechReviewer22",
+    rating: 2,
+    title: "Battery dies way too fast",
+    body: "Sound is decent but the battery only lasts about 4 hours, not the 8 hours advertised. I have to charge them halfway through my workday. For $200 I expected much better battery life. Considering returning them.",
+    date: "2024-11-14",
+    sentiment: { label: "negative", confidence: 0.89, scores: { positive: 0.05, negative: 0.89, neutral: 0.04, mixed: 0.02 } },
+    category: "battery_life",
+    spam_score: 0.05,
+    key_phrases: ["battery", "4 hours", "8 hours advertised", "$200"],
+  },
+  {
+    id: "rev-003",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "FrustratedBuyer",
+    rating: 1,
+    title: "Broke after 3 days",
+    body: "The left ear cup stopped working after just 3 days of normal use. No drops, no water damage, just stopped producing sound. Customer service told me to wait 5-7 business days for a replacement. Unacceptable for a premium product.",
+    date: "2024-11-13",
+    sentiment: { label: "negative", confidence: 0.94, scores: { positive: 0.01, negative: 0.94, neutral: 0.03, mixed: 0.02 } },
+    category: "build_quality",
+    spam_score: 0.03,
+    key_phrases: ["left ear cup", "3 days", "customer service", "premium product"],
+  },
+  {
+    id: "rev-004",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "CommuterJane",
+    rating: 4,
+    title: "Great sound, uncomfortable after 2 hours",
+    body: "Audio quality is top notch and the Bluetooth connection is rock solid. My only complaint is the ear cushions get hot and uncomfortable after about 2 hours of continuous use. If you take short breaks they're perfect.",
+    date: "2024-11-12",
+    sentiment: { label: "mixed", confidence: 0.72, scores: { positive: 0.35, negative: 0.15, neutral: 0.12, mixed: 0.38 } },
+    category: "comfort",
+    spam_score: 0.04,
+    key_phrases: ["audio quality", "Bluetooth", "ear cushions", "uncomfortable"],
+  },
+  {
+    id: "rev-005",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "BudgetShopper",
+    rating: 3,
+    title: "Good but not great for the price",
+    body: "They sound fine and look nice. But at this price point I expected better noise cancellation. My old pair from a cheaper brand actually blocked more noise. The app is also buggy and crashes frequently on Android.",
+    date: "2024-11-11",
+    sentiment: { label: "mixed", confidence: 0.65, scores: { positive: 0.20, negative: 0.25, neutral: 0.20, mixed: 0.35 } },
+    category: "value",
+    spam_score: 0.06,
+    key_phrases: ["price point", "noise cancellation", "cheaper brand", "app buggy"],
+  },
+  {
+    id: "rev-006",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "WFH_Dad",
+    rating: 5,
+    title: "Perfect for working from home",
+    body: "I bought these for video calls and they're amazing. The microphone picks up my voice clearly even when my kids are being loud in the next room. Noise cancellation is a lifesaver. Comfortable enough to wear all day.",
+    date: "2024-11-10",
+    sentiment: { label: "positive", confidence: 0.97, scores: { positive: 0.97, negative: 0.01, neutral: 0.01, mixed: 0.01 } },
+    category: "sound_quality",
+    spam_score: 0.01,
+    key_phrases: ["video calls", "microphone", "noise cancellation", "comfortable"],
+  },
+  {
+    id: "rev-007",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "BluetoothHater",
+    rating: 1,
+    title: "Bluetooth keeps disconnecting",
+    body: "Every 10-15 minutes the Bluetooth drops and I have to re-pair them. Tried with my iPhone 15 and my laptop, same issue on both. Factory reset didn't help. I've wasted hours troubleshooting. Returning these tomorrow.",
+    date: "2024-11-09",
+    sentiment: { label: "negative", confidence: 0.92, scores: { positive: 0.02, negative: 0.92, neutral: 0.03, mixed: 0.03 } },
+    category: "connectivity",
+    spam_score: 0.04,
+    key_phrases: ["Bluetooth drops", "re-pair", "iPhone 15", "factory reset"],
+  },
+  {
+    id: "rev-008",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "UpgradeKing",
+    rating: 4,
+    title: "Solid upgrade from my old pair",
+    body: "Coming from a budget pair, these are a huge step up. The sound stage is wide, bass is punchy without being overwhelming. Build quality feels premium. Only docked one star because the carrying case is flimsy.",
+    date: "2024-11-08",
+    sentiment: { label: "positive", confidence: 0.85, scores: { positive: 0.85, negative: 0.05, neutral: 0.05, mixed: 0.05 } },
+    category: "sound_quality",
+    spam_score: 0.02,
+    key_phrases: ["sound stage", "bass", "build quality", "carrying case"],
+  },
+  {
+    id: "rev-009",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "DurabilityMatters",
+    rating: 2,
+    title: "Ear cushions peeling already",
+    body: "Bought these 3 weeks ago and the faux leather on the ear cushions is already peeling off. The sound is great but what's the point if they fall apart this quickly? My $50 headphones lasted 2 years without this issue.",
+    date: "2024-11-07",
+    sentiment: { label: "negative", confidence: 0.87, scores: { positive: 0.08, negative: 0.87, neutral: 0.03, mixed: 0.02 } },
+    category: "build_quality",
+    spam_score: 0.05,
+    key_phrases: ["ear cushions", "peeling", "3 weeks", "$50 headphones"],
+  },
+  {
+    id: "rev-010",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "GymRat_Steve",
+    rating: 5,
+    title: "Gym approved",
+    body: "I use these at the gym every day. They stay on during heavy workouts, the sweat doesn't bother them, and the bass keeps me motivated. Pairing is instant every time I open the case. No complaints at all.",
+    date: "2024-11-06",
+    sentiment: { label: "positive", confidence: 0.95, scores: { positive: 0.95, negative: 0.01, neutral: 0.03, mixed: 0.01 } },
+    category: "comfort",
+    spam_score: 0.01,
+    key_phrases: ["gym", "heavy workouts", "sweat", "bass", "instant pairing"],
+  },
+  {
+    id: "rev-011",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "TouchControlHater",
+    rating: 3,
+    title: "Mixed feelings",
+    body: "Sound quality is genuinely impressive for the price. However the touch controls are way too sensitive. I accidentally pause music or skip tracks just by adjusting them on my head. Wish there was a way to disable touch controls.",
+    date: "2024-11-05",
+    sentiment: { label: "mixed", confidence: 0.68, scores: { positive: 0.30, negative: 0.20, neutral: 0.15, mixed: 0.35 } },
+    category: "usability",
+    spam_score: 0.03,
+    key_phrases: ["sound quality", "touch controls", "too sensitive", "accidentally pause"],
+  },
+  {
+    id: "rev-012",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "BillingNightmare",
+    rating: 1,
+    title: "Charged twice, no response from support",
+    body: "I was charged twice for this order. Emailed customer support 4 times over 2 weeks with no response. Called the phone number and was on hold for 45 minutes before giving up. The product itself is fine but this billing experience is terrible.",
+    date: "2024-11-04",
+    sentiment: { label: "negative", confidence: 0.91, scores: { positive: 0.03, negative: 0.91, neutral: 0.04, mixed: 0.02 } },
+    category: "customer_service",
+    spam_score: 0.02,
+    key_phrases: ["charged twice", "customer support", "no response", "45 minutes"],
+  },
+  {
+    id: "rev-spam-01",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "NewAccount_847",
+    rating: 1,
+    title: "Terrible",
+    body: "Bad. Don't buy.",
+    date: "2024-11-15",
+    sentiment: { label: "negative", confidence: 0.78, scores: { positive: 0.02, negative: 0.78, neutral: 0.15, mixed: 0.05 } },
+    category: "other",
+    spam_score: 0.89,
+    key_phrases: [],
+  },
+  {
+    id: "rev-spam-02",
+    product_id: "HEADPHONE-001",
+    product_name: "ProSound X500 Wireless Headphones",
+    user: "NewAccount_848",
+    rating: 1,
+    title: "Worst ever",
+    body: "Horrible product. Buy BRANDX instead they are much better click here for deal.",
+    date: "2024-11-15",
+    sentiment: { label: "negative", confidence: 0.82, scores: { positive: 0.01, negative: 0.82, neutral: 0.10, mixed: 0.07 } },
+    category: "other",
+    spam_score: 0.94,
+    key_phrases: ["BRANDX", "click here"],
+  },
+];
+
+// Aggregated sentiment data (what the dashboard shows)
+export const sentimentSummary = {
+  positive: 5,
+  negative: 5,
+  neutral: 0,
+  mixed: 4,
+  total: 14,
+};
+
+// Topic clusters discovered by unsupervised learning
+export const topicClusters = [
+  { id: 0, label: "Sound Quality", count: 4, sentiment: 0.82, color: "#10b981" },
+  { id: 1, label: "Battery Life", count: 2, sentiment: -0.65, color: "#ef4444" },
+  { id: 2, label: "Build Quality", count: 2, sentiment: -0.72, color: "#ef4444" },
+  { id: 3, label: "Connectivity", count: 2, sentiment: -0.80, color: "#ef4444" },
+  { id: 4, label: "Comfort", count: 2, sentiment: 0.45, color: "#f59e0b" },
+  { id: 5, label: "Customer Service", count: 1, sentiment: -0.91, color: "#ef4444" },
+  { id: 6, label: "Usability", count: 1, sentiment: 0.10, color: "#6b7280" },
+];
+
+// Sentiment trend over time (time-series data)
+export const sentimentTrend = [
+  { date: "Nov 1", positive: 12, negative: 5, mixed: 3 },
+  { date: "Nov 3", positive: 15, negative: 7, mixed: 4 },
+  { date: "Nov 5", positive: 10, negative: 8, mixed: 5 },
+  { date: "Nov 7", positive: 14, negative: 6, mixed: 3 },
+  { date: "Nov 9", positive: 11, negative: 9, mixed: 6 },
+  { date: "Nov 11", positive: 13, negative: 7, mixed: 4 },
+  { date: "Nov 13", positive: 16, negative: 5, mixed: 2 },
+  { date: "Nov 15", positive: 14, negative: 8, mixed: 5 },
+];
+
+// AI-generated summary (what Bedrock would produce)
+export const aiSummary = `Customers consistently praise the ProSound X500's audio quality, describing it as "incredible" with "crystal clear highs and deep bass." The noise cancellation receives strong positive feedback, particularly from remote workers and commuters.
+
+However, three significant issues emerge:
+1. **Battery life** falls short of the advertised 8 hours, with multiple users reporting only 4 hours of actual use.
+2. **Build quality concerns** — ear cushion peeling within weeks and hardware failures within days suggest durability problems.
+3. **Bluetooth connectivity** issues on iPhone 15 and laptops, with frequent disconnections requiring re-pairing.
+
+Two reviews flagged as likely spam (94% and 89% confidence) — short text, new accounts, competitor mentions.
+
+Recommendation: Prioritize battery and Bluetooth firmware updates. Investigate ear cushion material supplier.`;
+
+// Model performance metrics
+export const modelMetrics = {
+  sentiment_classifier: {
+    accuracy: 0.94,
+    precision: 0.92,
+    recall: 0.91,
+    f1_score: 0.915,
+    last_trained: "2024-11-01",
+  },
+  spam_detector: {
+    accuracy: 0.97,
+    precision: 0.95,
+    recall: 0.89,
+    f1_score: 0.92,
+    last_trained: "2024-10-28",
+  },
+  topic_classifier: {
+    accuracy: 0.88,
+    precision: 0.86,
+    recall: 0.84,
+    f1_score: 0.85,
+    last_trained: "2024-11-05",
+  },
+};
+
+// Business metrics
+export const businessMetrics = {
+  cost_per_review: 0.003,
+  reviews_processed_today: 847,
+  avg_response_time_ms: 230,
+  spam_caught: 23,
+  auto_responses_sent: 156,
+  human_escalations: 12,
+};

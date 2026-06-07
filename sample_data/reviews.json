@@ -1,0 +1,182 @@
+[
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_101",
+    "rating": 5.0,
+    "title": "Best headphones I've ever owned",
+    "body": "The sound quality is incredible. Crystal clear highs, deep bass, and the noise cancellation blocks out everything. I use them on my daily commute and in the office. Battery lasts a solid 7 hours. Worth every penny.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_102",
+    "rating": 2.0,
+    "title": "Battery dies way too fast",
+    "body": "Sound is decent but the battery only lasts about 4 hours, not the 8 hours advertised. I have to charge them halfway through my workday. For $200 I expected much better battery life. Considering returning them.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_103",
+    "rating": 1.0,
+    "title": "Broke after 3 days",
+    "body": "The left ear cup stopped working after just 3 days of normal use. No drops, no water damage, just stopped producing sound. Customer service told me to wait 5-7 business days for a replacement. Unacceptable for a premium product.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_104",
+    "rating": 4.0,
+    "title": "Great sound, uncomfortable after 2 hours",
+    "body": "Audio quality is top notch and the Bluetooth connection is rock solid. My only complaint is the ear cushions get hot and uncomfortable after about 2 hours of continuous use. If you take short breaks they're perfect.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_105",
+    "rating": 3.0,
+    "title": "Good but not great for the price",
+    "body": "They sound fine and look nice. But at this price point I expected better noise cancellation. My old pair from a cheaper brand actually blocked more noise. The app is also buggy and crashes frequently on Android.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_106",
+    "rating": 5.0,
+    "title": "Perfect for working from home",
+    "body": "I bought these for video calls and they're amazing. The microphone picks up my voice clearly even when my kids are being loud in the next room. Noise cancellation is a lifesaver. Comfortable enough to wear all day.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_107",
+    "rating": 1.0,
+    "title": "Bluetooth keeps disconnecting",
+    "body": "Every 10-15 minutes the Bluetooth drops and I have to re-pair them. Tried with my iPhone 15 and my laptop, same issue on both. Factory reset didn't help. I've wasted hours troubleshooting. Returning these tomorrow.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_108",
+    "rating": 4.0,
+    "title": "Solid upgrade from my old pair",
+    "body": "Coming from a budget pair, these are a huge step up. The sound stage is wide, bass is punchy without being overwhelming. Build quality feels premium. Only docked one star because the carrying case is flimsy.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_109",
+    "rating": 2.0,
+    "title": "Ear cushions peeling already",
+    "body": "Bought these 3 weeks ago and the faux leather on the ear cushions is already peeling off. The sound is great but what's the point if they fall apart this quickly? My $50 headphones lasted 2 years without this issue.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_110",
+    "rating": 5.0,
+    "title": "Gym approved",
+    "body": "I use these at the gym every day. They stay on during heavy workouts, the sweat doesn't bother them, and the bass keeps me motivated. Pairing is instant every time I open the case. No complaints at all.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_111",
+    "rating": 3.0,
+    "title": "Mixed feelings",
+    "body": "Sound quality is genuinely impressive for the price. However the touch controls are way too sensitive. I accidentally pause music or skip tracks just by adjusting them on my head. Wish there was a way to disable touch controls.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_112",
+    "rating": 1.0,
+    "title": "Charged twice, no response from support",
+    "body": "I was charged twice for this order. Emailed customer support 4 times over 2 weeks with no response. Called the phone number and was on hold for 45 minutes before giving up. The product itself is fine but this billing experience is terrible.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_113",
+    "rating": 4.0,
+    "title": "Great for flights",
+    "body": "Took these on a 12-hour international flight. Noise cancellation eliminated the engine noise completely. Battery lasted the whole flight with some to spare. Only wish they folded flatter for packing in my carry-on.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_114",
+    "rating": 5.0,
+    "title": "Audiophile quality at consumer price",
+    "body": "I'm a music producer and I'm genuinely impressed by the frequency response on these. The mids are clear, the highs don't get harsh at high volumes, and the bass is tight without muddying the mix. Using them as my daily drivers now.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_115",
+    "rating": 2.0,
+    "title": "Not compatible with my devices",
+    "body": "These don't work properly with my Samsung Galaxy S23. The audio codec defaults to SBC instead of aptX and the latency makes videos unwatchable. Also can't connect to two devices simultaneously which was a dealbreaker for me.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-002",
+    "user_id": "user_201",
+    "rating": 4.0,
+    "title": "Buen producto pero tarda en llegar",
+    "body": "La calidad de sonido es excelente y la cancelación de ruido funciona muy bien. El único problema fue que tardó 3 semanas en llegar cuando decía 5-7 días. El producto en sí merece 5 estrellas pero el envío fue decepcionante.",
+    "language": "es",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-002",
+    "user_id": "user_202",
+    "rating": 5.0,
+    "title": "Parfait pour le télétravail",
+    "body": "J'utilise ce casque tous les jours pour mes réunions en visio. Le micro est clair, la réduction de bruit est efficace et le confort est excellent même après 8 heures. Je recommande vivement.",
+    "language": "fr",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-002",
+    "user_id": "user_203",
+    "rating": 3.0,
+    "title": "音質は良いがバッテリーが弱い",
+    "body": "音質は価格以上の品質で満足しています。ただしバッテリーが4時間程度しか持たないのが残念です。通勤往復で使うと帰りには切れてしまいます。充電速度は速いので助かりますが改善を望みます。",
+    "language": "ja",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_spam_01",
+    "rating": 1.0,
+    "title": "Terrible",
+    "body": "Bad. Don't buy.",
+    "language": "en",
+    "images": []
+  },
+  {
+    "product_id": "HEADPHONE-001",
+    "user_id": "user_spam_02",
+    "rating": 1.0,
+    "title": "Worst ever",
+    "body": "Horrible product. Buy BRANDX instead they are much better click here for deal.",
+    "language": "en",
+    "images": []
+  }
+]
